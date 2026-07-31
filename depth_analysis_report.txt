@@ -1,0 +1,26 @@
+Depth of Artificial Neural Networks (ANNs)
+
+In this experiment, three ANN architectures with different depths were tested using the same dataset and ReLU activation:
+
+1. Shallow network: one hidden layer (8 units)
+2. Medium network: two hidden layers (16 and 16 units)
+3. Deep network: three hidden layers (16, 16, and 16 units)
+
+The goal was to observe how increasing the depth of the network affects learning behavior and test accuracy.
+
+Observed results:
+- Shallow network: accuracy = 0.908
+- Medium network: accuracy = 0.900
+- Deep network: accuracy = 0.933
+
+Interpretation:
+- A shallow network has limited representational power and may not learn the decision boundary as well as deeper networks.
+- A medium-depth network can learn better than the shallow one, but may still be less stable than the deeper model.
+- The deep network achieved the best accuracy in this experiment, showing that additional depth can improve feature learning when the model is trained carefully.
+
+Plots generated:
+- outputs/depth_comparison.png: loss versus epochs for shallow, medium, and deep models
+- outputs/depth_accuracy.png: test accuracy versus network depth
+
+Conclusion:
+Depth helps ANNs learn more complex patterns by allowing the network to build hierarchical features. However, increasing depth also makes optimization more challenging, so the improvement depends on the dataset and training setup.
